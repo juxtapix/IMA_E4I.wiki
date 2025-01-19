@@ -3,8 +3,8 @@
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/office-hours/)   
-NYU ITP, Spring 2025  
-THU 2:50-5:50pm
+NYU IMA, Spring 2025  
+TUE 3:40PM - 6:40PM
 
 ## Overview
 
@@ -196,7 +196,7 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 
 
 **Conduct**  
-This class meets every THU from 2:50pm to 5:50pm.
+This class meets every TUE from 3:40PM to 6:40PM.
 Please be punctual and respectful to each other.
 
 **Participation**  
