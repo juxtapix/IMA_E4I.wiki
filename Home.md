@@ -1,4 +1,4 @@
-# Electronics for Inventors
+# Topics: Electronics for Inventors
 
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
