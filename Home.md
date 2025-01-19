@@ -174,7 +174,7 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 ## Requirements
 
 **Pre-requisites**  
- Prerequisites include an open mind, interest for electronics, the drive to make, and physical computing.
+ Prerequisites include an open mind, interest in electronics, physical computing, and the drive to make.
 
 **Readings**   
 This class will use as a backbone the book "Practical Electronics for Inventors - 4th Edition" by Paul Scherz and Simon Monk, this is a required textbook. [link](https://www.amazon.com/Practical-Electronics-Inventors-Fourth-Scherz/dp/1259587541)   
