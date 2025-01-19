@@ -189,11 +189,10 @@ You will need basic supplies for circuit prototyping. [list](Supplies)
 ***30%***  Participation in class and workshops.   
 ***20%***  Attendance and Punctuality.   
 
-
-More than two absences will result in a failing grade. Arriving to two classes more than 10 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class.
-
 Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-policies/pass-fail) which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
+**Attendance**
+More than two absences will result in a failing grade. Arriving to two classes more than 10 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class.
 
 **Conduct**  
 This class meets every TUE from 3:40PM to 6:40PM.
