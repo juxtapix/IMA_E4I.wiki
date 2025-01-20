@@ -116,9 +116,20 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
   * Voltage regulator
   * Bridge rectifier
 - **LAB:**
-  * Variable Power Supply
+  * Variable Power Supply _ Part I
 
 ### Class #8:
+- **Concepts:**
+  * Power Supplies
+  * AC / DC
+- **Components:**
+  * Transformer
+  * Voltage regulator
+  * Bridge rectifier
+- **LAB:**
+  * Variable Power Supply _ Part II
+
+### Class #9:
 - **Concepts:**
   * Audio
   * Noise
@@ -129,7 +140,7 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
   * DTMF tone decoder  
   * Speaker amplifier
 
-### Class #9:
+### Class #10:
 - **Concepts:**
   * Digital Signals                       
   * PWM (Pulse With Modulation)           
@@ -142,7 +153,7 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
   * PWM stepper  
   * PWM servo (using 555)
 
-### Class #10:
+### Class #11:
 - **Concepts:**
   * Microcontrollers
   * Sensors
@@ -153,7 +164,7 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 - **LAB:**
   * Arduino from Scratch (ATMEGA328)
 
-### Class #11:
+### Class #12:
 - **Concepts:**
   * Protocols (RS232/485/Midi/DMX512)
 - **Components:**
@@ -161,11 +172,17 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 - **LAB:**
   * MAX485 / DMX
 
-### Class #12:
+### Class #13:
+- **Concepts:**
+  * System Integration
+- **LAB:**
+  * Work Session
+
+### Class #14:
 - **Concepts:**
   * Electromagnetic Spectrum
 - **Tools/Skills::**
-  * SDR
+  * Flipper Zero / SDR
 - **LAB:**
   * 315MHz Radio Receiver
 
