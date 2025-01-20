@@ -201,14 +201,14 @@ It is expected that you will spend 6 to 8 hours a week on the class outside of c
 **Supplies**   
 You will need basic supplies for circuit prototyping. [list](Supplies)
 
-**Assessment**  
+**Assessment and Grades**  
+Grades for the course will follow the standard A through F letter grading system and will be determined by the following breakdown:   
+
 ***50%***  Demonstration of understanding of concepts explained in the class lectures, workshops and text.   
 ***30%***  Participation in class and workshops.   
 ***20%***  Attendance and Punctuality.   
 
-Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-policies/pass-fail) which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
-
-**Attendance**
+**Attendance**   
 More than two absences will result in a failing grade. Arriving to two classes more than 10 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class.
 
 **Conduct**  
