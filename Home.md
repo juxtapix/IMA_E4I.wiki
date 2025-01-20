@@ -204,9 +204,9 @@ You will need basic supplies for circuit prototyping. [list](Supplies)
 **Assessment and Grades**  
 Grades for the course will follow the standard A through F letter grading system and will be determined by the following breakdown:   
 
-***50%***  Demonstration of understanding of concepts explained in the class lectures, workshops and text.   
-***30%***  Participation in class and workshops.   
-***20%***  Attendance and Punctuality.   
+_***50%***  Demonstration of understanding of concepts explained in the class lectures, workshops and text._   
+_***30%***  Participation in class and workshops._   
+_***20%***  Attendance and Punctuality._   
 
 **Attendance**   
 More than two absences will result in a failing grade. Arriving to two classes more than 10 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class.
