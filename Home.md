@@ -3,6 +3,10 @@
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/office-hours/)   
+
+TA: Jasmine Nackash   
+[Office Hours](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2LKRVh54aEwbnDOwo9de4A1o5UXQmZULZBViUF8D5QmuE_9q-J053OuEM2SWEBIIgce5AnWwBh?gv=true)
+
 NYU IMA, Spring 2025  
 TUE 3:40PM - 6:40PM
 
